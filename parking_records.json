@@ -1,0 +1,20 @@
+[
+    {
+        "slot": 1,
+        "vehicle_number": "TS09AB1234",
+        "owner": "Rahul",
+        "vehicle_type": "Car",
+        "status": "Occupied",
+        "entry_time": "2026-11-25 10:30:00",
+        "exit_time": ""
+    },
+    {
+        "slot": 2,
+        "vehicle_number": "TS10CD5678",
+        "owner": "Priya",
+        "vehicle_type": "Bike",
+        "status": "Released",
+        "entry_time": "2026-11-25 10:35:00",
+        "exit_time": "2026-11-26 13:26:38"
+    }
+]
